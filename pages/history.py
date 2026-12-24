@@ -66,8 +66,7 @@ if not data_berjalan:
 else:
     for item in data_berjalan:
         persen = int((item["selesai"] / item["total"]) * 100)
-        with st.container(border=True):
-            st.markdown('<span class="active-progress-marker"></span>', unsafe_allow_html=True)
+        with st.container(border=True, key=f"active-card-{item['id']}"):
             col_info, col_aksi = st.columns([3.5, 1.1], vertical_alignment="center")
             with col_info:
                 st.markdown(f"""

@@ -70,41 +70,40 @@ st.markdown(f"""
     <div class="detail-estimate">Estimasi waktu pengerjaan: 30 menit.</div>
 """, unsafe_allow_html=True)
 
-# --- 2. GRID 2 KOLOM KARTU LANGKAH + TOMBOL SELESAI ---
-col_grid, col_aksi = st.columns([4.2, 1], vertical_alignment="bottom", gap="large")
+# --- 2. GRID 2 KOLOM KARTU LANGKAH (FULL WIDTH) ---
+cols = st.columns(2, gap="medium")
+for idx, step in enumerate(langkah_list):
+    no = step["no"]
+    if no <= selesai:
+        status_class = "done"
+        status_label = "Selesai"
+        badge_content = "✓"
+    elif no == selesai + 1:
+        status_class = "current"
+        status_label = "Sekarang"
+        badge_content = str(no)
+    else:
+        status_class = "pending"
+        status_label = "Belum"
+        badge_content = str(no)
 
-with col_grid:
-    cols = st.columns(2, gap="medium")
-    for idx, step in enumerate(langkah_list):
-        no = step["no"]
-        if no <= selesai:
-            status_class = "done"
-            status_label = "Selesai"
-            badge_content = "✓"
-        elif no == selesai + 1:
-            status_class = "current"
-            status_label = "Sekarang"
-            badge_content = str(no)
-        else:
-            status_class = "pending"
-            status_label = "Belum"
-            badge_content = str(no)
-
-        with cols[idx % 2]:
-            st.markdown(f"""
-                <div class="step-card {status_class}">
-                    <div class="step-badge {status_class}">{badge_content}</div>
-                    <div class="step-body">
-                        <div class="step-header">
-                            <span class="step-title">{step["judul"]}</span>
-                            <span class="step-status">{status_label}</span>
-                        </div>
-                        <div class="step-text">{step["deskripsi"]}</div>
+    with cols[idx % 2]:
+        st.markdown(f"""
+            <div class="step-card {status_class}">
+                <div class="step-badge {status_class}">{badge_content}</div>
+                <div class="step-body">
+                    <div class="step-header">
+                        <span class="step-title">{step["judul"]}</span>
+                        <span class="step-status">{status_label}</span>
                     </div>
+                    <div class="step-text">{step["deskripsi"]}</div>
                 </div>
-            """, unsafe_allow_html=True)
+            </div>
+        """, unsafe_allow_html=True)
 
-with col_aksi:
+# --- 3. TOMBOL SELESAI DI KANAN BAWAH ---
+_, col_btn = st.columns([4, 1.2])
+with col_btn:
     st.markdown('<div class="finish-btn">', unsafe_allow_html=True)
     if st.button("Selesai Pengolahan", use_container_width=True):
         st.session_state.jumlah_selesai = total_langkah
