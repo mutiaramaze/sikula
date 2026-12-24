@@ -18,13 +18,14 @@ input_limbah = st.Page("pages/input_limbah.py", title="Input Limbah", url_path="
 history = st.Page("pages/history.py", title="history", url_path="history")
 education = st.Page("pages/education.py", title="education", url_path="education")
 settings = st.Page("pages/settings.py", title="Pengaturan", url_path="settings")
+detail_pengolahan = st.Page("pages/detail_pengolahan.py", title="Detail Pengolahan", url_path="detail_pengolahan")
 
 pg = st.navigation(
-    [register, login, homepage, input_limbah, history, education, settings],
+    [register, login, homepage, input_limbah, history, detail_pengolahan, education, settings],
     position="hidden",
 )
 if pg != register and pg != login:
     with open("styles/sidebar.css", encoding="utf-8") as f:
         st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
-    render_sidebar(homepage, input_limbah, history, education, settings)
+    render_sidebar(homepage, history, education, settings)
 pg.run()

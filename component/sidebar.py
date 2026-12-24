@@ -5,7 +5,7 @@ def render_sidebar(
     halaman_beranda,
     halaman_riwayat,
     halaman_edukasi,
-    halaman_pengaturan=None,
+    halaman_pengaturan,
     nama_user="Azzam SSR",
     level_user="Eco Explorer",
     inisial="AS",

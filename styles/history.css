@@ -1,0 +1,128 @@
+/* Header halaman */
+.riwayat-header {
+    padding-bottom: 14px;
+    border-bottom: 1px solid #EAEFEA;
+    margin-bottom: 22px;
+}
+.riwayat-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #8A968F;
+    margin-bottom: 2px;
+}
+.riwayat-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1E2923;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* 3 Kartu Statistik */
+.stat-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EAEFEA;
+    border-radius: 16px;
+    padding: 20px 22px;
+    box-shadow: 0 2px 10px rgba(26, 62, 45, 0.03);
+    margin-bottom: 24px;
+}
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1A3E2D;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+.stat-label {
+    font-size: 12px;
+    color: #8A968F;
+    font-weight: 500;
+}
+
+/* Judul Section */
+.riwayat-section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1E2923;
+    margin: 8px 0 12px 0;
+}
+
+/* Kartu Sedang Dikerjakan (hijau sage) */
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) {
+    background-color: #93B0A1 !important;
+    border: none !important;
+    border-radius: 16px !important;
+    padding: 18px 22px !important;
+    margin-bottom: 16px !important;
+}
+.active-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #16261E;
+    margin-bottom: 4px;
+}
+.active-subtitle {
+    font-size: 12px;
+    color: #21362B;
+    margin-bottom: 12px;
+}
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background-color: #E6ECE8;
+    border-radius: 999px;
+    overflow: hidden;
+}
+.progress-fill {
+    height: 100%;
+    background-color: #1F7A4C;
+    border-radius: 999px;
+}
+
+/* Tombol pill gelap di dalam kartu progres */
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) .stButton > button {
+    background-color: #123625 !important;
+    color: #FFFFFF !important;
+    border-radius: 999px !important;
+    padding: 0.5rem 1.2rem !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border: none !important;
+}
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) .stButton > button:hover {
+    background-color: #1C4D36 !important;
+}
+
+/* Empty state Sudah Selesai */
+.riwayat-empty {
+    text-align: center;
+    color: #8A968F;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 70px 20px;
+}
+
+/* Kartu item selesai (grid 2 kolom) */
+.done-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EAEFEA;
+    border-radius: 20px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px rgba(26, 62, 45, 0.06);
+}
+.done-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111815;
+    margin-bottom: 4px;
+    line-height: 1.25;
+}
+.done-meta {
+    font-size: 13px;
+    color: #7D8B84;
+    line-height: 1.4;
+}
