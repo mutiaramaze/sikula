@@ -1,5 +1,20 @@
+/* Rapatkan jarak atas konten utama */
+.block-container,
+[data-testid="stMainBlockContainer"],
+[data-testid="stAppViewBlockContainer"] {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+}
+
+/* Hilangkan celah kosong dari elemen <style> */
+[data-testid="stElementContainer"]:has(style) {
+    display: none !important;
+}
+
 /* Header halaman */
 .riwayat-header {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
     padding-bottom: 14px;
     border-bottom: 1px solid #EAEFEA;
     margin-bottom: 22px;
@@ -50,13 +65,19 @@
 }
 
 /* Kartu Sedang Dikerjakan (hijau sage) */
-div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) {
+[class*="st-key-active-card"] {
     background-color: #93B0A1 !important;
     border: none !important;
     border-radius: 16px !important;
-    padding: 18px 22px !important;
+    padding: 20px 24px 22px 24px !important;
     margin-bottom: 16px !important;
 }
+
+/* Hilangkan celah vertikal bawaan di dalam kartu */
+[class*="st-key-active-card"] [data-testid="stVerticalBlock"] {
+    gap: 0 !important;
+}
+
 .active-title {
     font-size: 16px;
     font-weight: 700;
@@ -74,6 +95,7 @@ div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) {
     background-color: #E6ECE8;
     border-radius: 999px;
     overflow: hidden;
+    margin-bottom: 4px;
 }
 .progress-fill {
     height: 100%;
@@ -82,7 +104,7 @@ div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) {
 }
 
 /* Tombol pill gelap di dalam kartu progres */
-div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) .stButton > button {
+[class*="st-key-active-card"] .stButton > button {
     background-color: #123625 !important;
     color: #FFFFFF !important;
     border-radius: 999px !important;
@@ -91,7 +113,7 @@ div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) .st
     font-weight: 600 !important;
     border: none !important;
 }
-div[data-testid="stVerticalBlockBorderWrapper"]:has(.active-progress-marker) .stButton > button:hover {
+[class*="st-key-active-card"] .stButton > button:hover {
     background-color: #1C4D36 !important;
 }
 
