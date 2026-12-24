@@ -1,0 +1,159 @@
+/* Sembunyikan header & sidebar */
+[data-testid="stHeader"],
+[data-testid="stSidebar"],
+[data-testid="stSidebarCollapsedControl"] {
+    display: none !important;
+}
+
+/* Reset penuh layar */
+[data-testid="stMainBlockContainer"],
+[data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"],
+[data-testid="stLayoutWrapper"]:has(.panel-kiri) {
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+}
+
+/* Split layar: kiri 44%, kanan 56% */
+[data-testid="stHorizontalBlock"]:has(.panel-kiri) {
+    gap: 0 !important;
+    margin: 0 !important;
+    min-height: 100vh !important;
+
+    > [data-testid="stColumn"] {
+        display: flex !important;
+        flex-direction: column !important;
+        min-height: 100vh !important;
+    }
+
+    > [data-testid="stColumn"]:nth-child(1) {
+        flex: 0 0 44% !important;
+        max-width: 44% !important;
+        padding: 0 !important;
+        background: var(--hijau) !important;
+
+        > div,
+        [data-testid="stVerticalBlock"],
+        [data-testid="stElementContainer"],
+        [data-testid="stMarkdown"],
+        [data-testid="stMarkdownContainer"] {
+            flex: 1 !important;
+            display: flex !important;
+            flex-direction: column !important;
+            height: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            gap: 0 !important;
+        }
+    }
+
+    > [data-testid="stColumn"]:nth-child(2) {
+        flex: 0 0 56% !important;
+        max-width: 56% !important;
+        box-sizing: border-box !important;
+        padding: 32px 24px !important;
+
+        > div {
+            flex: 1 !important;
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: center !important;
+        }
+    }
+}
+
+/* Panel hijau */
+.panel-kiri {
+    position: relative;
+    overflow: hidden;
+    flex: 1;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 44px 48px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.grup-lingkaran { position: absolute; right: -170px; bottom: 0; width: 440px; height: 440px; pointer-events: none; }
+.ring { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+.ring-thick { width: 420px; }
+.ring-thin { width: 320px; }
+.ring-medium { width: 230px; }
+
+.brand, .konten-kiri, .daftar-langkah { position: relative; z-index: 1; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.kotak-logo { width: 40px; height: 40px; border-radius: 12px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); display: grid; place-items: center; }
+.logo-img { width: 24px; height: 24px; object-fit: contain; }
+.nama-brand { font-size: 18px; font-weight: 700; line-height: 1.15; }
+.sub-brand { font-size: 10px; letter-spacing: .14em; color: rgba(255,255,255,.7); }
+
+.konten-kiri { padding: 32px 0; }
+.badge { display: inline-block; padding: 6px 14px; margin-bottom: 18px; border-radius: 999px; background: rgba(183,201,106,.15); color: var(--hijau-muda); font-size: 10.5px; font-weight: 700; letter-spacing: .1em; }
+.judul-utama { color: #fff !important; font-size: clamp(2.2rem, 3.2vw, 3rem) !important; font-weight: 800 !important; line-height: 1.1 !important; margin: 0 0 16px !important; }
+.deskripsi { color: rgba(255,255,255,.78); font-size: 14.5px; line-height: 1.6; max-width: 410px; margin: 0; }
+
+.daftar-langkah { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.kartu-langkah { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 12px; padding: 14px 16px; }
+.nomor-langkah { color: var(--hijau-muda); font-size: 11px; font-weight: 700; margin-bottom: 6px; }
+.judul-langkah { font-size: 12.5px; font-weight: 600; }
+
+/* Kartu form */
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .header-card) {
+    background: #fff !important;
+    border: 1px solid var(--garis) !important;
+    border-radius: 20px !important;
+    padding: 36px 36px 26px !important;
+    box-shadow: 0 18px 45px rgba(21,62,44,.06) !important;
+    width: 100% !important;
+    max-width: 460px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+}
+.header-card { margin-bottom: 10px; }
+.label-atas { color: var(--hijau); font-size: 11px; font-weight: 700; letter-spacing: .1em; margin-bottom: 8px; }
+.judul-card { color: var(--teks) !important; font-size: 27px !important; font-weight: 800 !important; margin: 0 0 6px !important; }
+.subjudul-card { color: var(--abu); font-size: 13.5px; margin: 0; }
+
+[data-testid="stForm"] {
+    border: none !important;
+    padding: 0 !important;
+
+    [data-testid="stVerticalBlock"] { gap: .65rem !important; }
+    [data-testid="stWidgetLabel"] p { font-size: 13px !important; font-weight: 600 !important; color: var(--teks) !important; }
+
+    div[data-baseweb="input"] { background: #FCFCF9 !important; border: 1px solid #E3E6DE !important; border-radius: 10px !important; min-height: 44px !important; }
+    div[data-baseweb="input"]:focus-within { border-color: var(--hijau) !important; }
+    div[data-baseweb="base-input"], input { background: transparent !important; color: var(--teks) !important; font-size: 13.5px !important; }
+    input::placeholder { color: #8A948E !important; }
+
+    [data-testid="stFormSubmitButton"] button { width: 100% !important; background: var(--hijau) !important; border: none !important; border-radius: 999px !important; min-height: 46px !important; margin-top: 8px !important; }
+    [data-testid="stFormSubmitButton"] button:hover { background: #1E543C !important; }
+    [data-testid="stFormSubmitButton"] button p { color: #fff !important; font-weight: 600 !important; }
+}
+
+.teks-bantuan { color: var(--abu); margin: -6px 0 6px 2px !important; }
+.stApp .teks-bantuan, .stApp .teks-bantuan p { font-size: 11.5px !important; }
+
+/* Footer satu baris */
+.garis-pemisah { border: 0; border-top: 1px solid var(--garis); margin: 14px 0 12px !important; }
+.teks-footer { font-size: 13.5px; color: var(--abu); margin: 0 !important; }
+
+[data-testid="stHorizontalBlock"]:has(.teks-footer):not(:has(.panel-kiri)) {
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 6px !important;
+    width: fit-content !important;
+    margin: 0 auto !important;
+
+    > [data-testid="stColumn"] { flex: 0 0 auto !important; width: auto !important; min-width: auto !important; }
+    > [data-testid="stColumn"], [data-testid="stVerticalBlock"], [data-testid="stElementContainer"], [data-testid="stMarkdownContainer"] {
+        display: flex !important; align-items: center !important; margin: 0 !important; padding: 0 !important;
+    }
+
+    a[data-testid="stPageLink-NavLink"] { padding: 0 !important; margin: 0 !important; min-height: 0 !important; background: transparent !important; }
+    a[data-testid="stPageLink-NavLink"] p { color: var(--hijau) !important; font-weight: 700 !important; font-size: 13.5px !important; margin: 0 !important; }
+}

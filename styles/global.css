@@ -1,0 +1,24 @@
+:root {
+    --hijau: #153E2C;
+    --hijau-muda: #B7C96A;
+    --latar: #F7F8F3;
+    --teks: #111815;
+    --abu: #64706A;
+    --garis: #ECEFE8;
+}
+
+html, body, .stApp, [data-testid="stAppViewContainer"] {
+    background: var(--latar) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+}
+
+/* Hilangkan celah kosong <style> & toolbar kanan atas di semua halaman */
+[data-testid="stElementContainer"]:has(style),
+[data-testid="stAppDeployButton"],
+[data-testid="stMainMenu"],
+[data-testid="stToolbarActions"],
+[data-testid="stStatusWidget"] {
+    display: none !important;
+}

@@ -1,0 +1,83 @@
+/* kasih jarak biar ga nimpa teks */
+@media (max-width: 768px) {
+    .stApp [data-testid="stMainBlockContainer"] {
+        padding-top: 4.5rem !important;
+    }
+}
+
+.stApp:has(section[data-testid="stSidebar"][aria-expanded="false"]) [data-testid="stMainBlockContainer"] {
+    padding-top: 4.5rem !important;
+}
+
+/* Header transparan + klik tembus ke konten di bawahnya */
+header[data-testid="stHeader"] {
+    background: transparent !important;
+    height: auto !important;
+    pointer-events: none !important;
+}
+
+[data-testid="collapsedControl"],
+[data-testid="stExpandSidebarButton"],
+[data-testid="stSidebarCollapsedControl"],
+header[data-testid="stHeader"] button {
+    display: flex !important;
+    visibility: visible !important;
+    z-index: 999999 !important;
+    background: #E6F0DF !important;
+    color: var(--hijau) !important;
+    border-radius: 10px !important;
+    margin: 8px !important;
+    pointer-events: auto !important;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] { background: #FAFBF9 !important; border-right: 1px solid var(--garis) !important; resize: none !important; }
+section[data-testid="stSidebar"][aria-expanded="true"] { width: 220px !important; min-width: 220px !important; max-width: 220px !important; }
+section[data-testid="stSidebar"] div[role="separator"],
+[data-testid="stSidebar"] [data-testid="stSidebarCollapseButton"] + div,
+section[data-testid="stSidebar"] [data-testid="stElementContainer"]:has(style) { display: none !important; }
+[data-testid="stSidebarUserContent"] { padding: 1.5rem 0.85rem 1rem !important; }
+
+/* Brand */
+.sidebar-brand { display: flex; align-items: center; gap: 10px; padding: 4px; }
+.sidebar-logo-box { width: 40px; height: 40px; border-radius: 11px; background: var(--hijau); display: grid; place-items: center; flex-shrink: 0; }
+.sidebar-logo-img { width: 24px; height: 24px; object-fit: contain; }
+.sidebar-brand-name { font-size: 20px; font-weight: 700; color: var(--teks); line-height: 1.1; }
+.sidebar-brand-sub { font-size: 9px; letter-spacing: 0.15em; color: var(--abu); margin-top: 2px; }
+
+/* Menu Utama */
+.sidebar-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: var(--abu); margin: 24px 0 8px 8px; }
+[class*="st-key-nav-"] { gap: 0 !important; margin: 0 !important; }
+section[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"] {
+    display: flex; align-items: center; gap: 10px; padding: 9px 12px;
+    border-radius: 12px; font-weight: 500; color: #5A6B62; transition: background-color 0.15s ease;
+}
+section[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"]:hover { background: #F0F5EE; color: var(--hijau); }
+section[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"][aria-current="page"] { background: #E6F0DF; color: var(--hijau); font-weight: 700; }
+
+/* Ikon menu */
+[class*="st-key-nav-"] [data-testid="stPageLink-NavLink"]::before {
+    content: ""; width: 18px; height: 18px; flex-shrink: 0;
+    background-size: contain; background-repeat: no-repeat; background-position: center;
+}
+.st-key-nav-beranda [data-testid="stPageLink-NavLink"]::before { background-image: url("/app/static/images/homepage.svg"); }
+.st-key-nav-riwayat [data-testid="stPageLink-NavLink"]::before { background-image: url("/app/static/images/history.svg"); }
+.st-key-nav-edukasi [data-testid="stPageLink-NavLink"]::before { background-image: url("/app/static/images/education.svg"); }
+
+.sidebar-spacer { height: calc(100vh - 480px); min-height: 24px; }
+
+/* Kartu Profil */
+a.profile-card {
+    display: flex; align-items: center; gap: 10px;
+    background: #FFFFFF; border: 1px solid var(--garis); border-radius: 14px;
+    padding: 12px; margin-top: 8px;
+    box-shadow: 0 2px 10px rgba(21, 62, 44, 0.04);
+    text-decoration: none !important; color: var(--teks) !important;
+    transition: background-color 0.15s ease;
+}
+a.profile-card:hover { background: #F0F5EE; }
+.profile-avatar { width: 36px; height: 36px; border-radius: 50%; background: #F5CE85; color: var(--teks); font-weight: 700; font-size: 13px; display: grid; place-items: center; flex-shrink: 0; }
+.profile-info { flex: 1; min-width: 0; }
+.profile-name { font-size: 13px; font-weight: 700; color: var(--teks); line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.profile-level { font-size: 11px; color: var(--abu); margin-top: 2px; }
+.profile-arrow { color: #9AA59F; font-size: 18px; }

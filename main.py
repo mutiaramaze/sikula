@@ -1,0 +1,30 @@
+import streamlit as st
+from component.sidebar import render_sidebar
+
+st.set_page_config(
+    page_title="Sikula - Smart Waste",
+    page_icon="static/images/favicon.png",
+    layout="wide",
+    initial_sidebar_state="collapsed",
+)
+
+with open("styles/global.css", encoding="utf-8") as f:
+    st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
+
+register = st.Page("pages/register.py", title="Daftar - Sikula Smart Waste", url_path="register", default=True)
+login = st.Page("pages/login.py", title="Masuk - Sikula Smart Waste", url_path="login")
+homepage = st.Page("pages/homepage.py", title="homepage", url_path="homepage")
+input_limbah = st.Page("pages/input_limbah.py", title="Input Limbah", url_path="input_limbah")
+history = st.Page("pages/history.py", title="history", url_path="history")
+education = st.Page("pages/education.py", title="education", url_path="education")
+settings = st.Page("pages/settings.py", title="Pengaturan", url_path="settings")
+
+pg = st.navigation(
+    [register, login, homepage, input_limbah, history, education, settings],
+    position="hidden",
+)
+if pg != register and pg != login:
+    with open("styles/sidebar.css", encoding="utf-8") as f:
+        st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
+    render_sidebar(homepage, input_limbah, history, education, settings)
+pg.run()

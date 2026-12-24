@@ -1,0 +1,65 @@
+[data-testid="stMainBlockContainer"] {
+    max-width: 1100px;
+    padding-top: 2rem !important;
+}
+
+/* Teks header & kartu */
+.stApp p.kecil { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--abu); margin: 0 0 6px !important; }
+.stApp p.judul { font-size: 32px; font-weight: 800; color: var(--teks); line-height: 1.15; margin: 0 0 4px !important; }
+.stApp p.sub { font-size: 15px; font-weight: 600; color: var(--hijau); margin: 0 0 4px !important; }
+.stApp p.slogan { font-size: 13.5px; color: var(--abu); margin: 0 0 24px !important; }
+
+/* Kartu kelas */
+[class*="st-key-kelas_"] {
+    background: #fff;
+    border: 1px solid var(--garis);
+    border-radius: 18px;
+    padding: 0 !important;
+    gap: 0 !important;
+    box-shadow: 0 6px 20px rgba(21, 62, 44, 0.05);
+}
+.atas { height: 130px; border-radius: 18px 18px 0 0; display: grid; place-items: center; }
+.bulat { width: 64px; height: 64px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 28px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06); }
+.isi { padding: 18px 20px 10px; }
+.stApp p.nama { font-size: 17px; font-weight: 700; color: var(--teks); margin: 0 0 6px !important; }
+.stApp p.ket { font-size: 13.5px; color: var(--abu); line-height: 1.45; margin: 0 !important; }
+
+/* Tombol Mulai belajar */
+[class*="st-key-mulai_"] { padding: 0 20px 18px; }
+[class*="st-key-mulai_"] button {
+    background: var(--hijau) !important;
+    color: #fff !important;
+    border: 0 !important;
+    border-radius: 12px !important;
+    padding: 0.55rem 1rem !important;
+    font-weight: 600 !important;
+}
+[class*="st-key-mulai_"] button:hover { background: #1E543C !important; }
+
+[class*="st-key-kelas_"] [data-testid="stMarkdown"],
+[class*="st-key-kelas_"] [data-testid="stMarkdownContainer"] {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.isi {
+    padding: 18px 20px 16px;
+}
+.stApp p.nama {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--teks);
+    margin: 0 0 6px !important;
+}
+.stApp p.ket {
+    font-size: 13.5px;
+    color: var(--abu);
+    line-height: 1.45;
+    margin: 0 !important;
+    min-height: 2.95em; /* bikin teks 1 baris & 2 baris sejajar */
+}
+
+/* Tombol Mulai belajar */
+[class*="st-key-mulai_"] {
+    padding: 4px 20px 18px !important;
+}

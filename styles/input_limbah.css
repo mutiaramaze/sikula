@@ -1,0 +1,93 @@
+/* Judul utama kiri */
+.input-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1E2923;
+    line-height: 1.15;
+    margin: 0 0 8px 0;
+}
+.input-subtitle {
+    font-size: 13.5px;
+    color: #6B7E72;
+    margin-bottom: 18px;
+}
+
+/* Label & counter foto */
+.field-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 4px 0 6px 0;
+}
+.field-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1E2923;
+}
+.field-label-mb {
+    margin-bottom: 6px;
+}
+.field-label-deskripsi {
+    margin: 12px 0 6px 0;
+}
+.field-counter {
+    font-size: 12px;
+    color: #8A968F;
+    font-weight: 500;
+}
+
+/* Area upload hijau lembut & dashed */
+[data-testid="stMainBlockContainer"] [data-testid="stFileUploaderDropzone"] {
+    background-color: #EFF5EC !important;
+    border: 1.5px dashed #7EA87B !important;
+    border-radius: 16px !important;
+    padding: 36px 20px !important;
+}
+[data-testid="stMainBlockContainer"] [data-testid="stFileUploaderDropzone"] button {
+    background-color: #FFFFFF !important;
+    color: #1A3E2D !important;
+    border: 1px solid #C9DEC7 !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    width: auto !important;
+}
+
+/* Tombol kategori (st.pills) */
+[data-testid="stMainBlockContainer"] button[data-testid="stBaseButton-pills"] {
+    border-radius: 10px !important;
+    border: 1px solid #DCE3DF !important;
+    background-color: #FFFFFF !important;
+    color: #3E4D45 !important;
+    font-weight: 500 !important;
+    padding: 6px 18px !important;
+}
+[data-testid="stMainBlockContainer"] button[data-testid="stBaseButton-pillsActive"] {
+    border-radius: 10px !important;
+    border: 1.5px solid #4A7A4E !important;
+    background-color: #E6F0DF !important;
+    color: #1A3E2D !important;
+    font-weight: 600 !important;
+    padding: 6px 18px !important;
+}
+
+/* Tombol sekunder (kamera) */
+[data-testid="stMainBlockContainer"] .st-key-cam-btn .stButton > button {
+    background-color: #FFFFFF !important;
+    color: #1A3E2D !important;
+    border: 1px solid #D5DDD8 !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+}
+[data-testid="stMainBlockContainer"] .st-key-cam-btn .stButton > button:hover {
+    background-color: #F4F8F2 !important;
+    border-color: #7EA87B !important;
+}
+
+/* Input teks, angka, dan dropdown */
+[data-testid="stMainBlockContainer"] textarea,
+[data-testid="stMainBlockContainer"] input[type="number"],
+[data-testid="stMainBlockContainer"] div[data-baseweb="select"] > div {
+    border-radius: 12px !important;
+    border-color: #DCE3DF !important;
+    background-color: #FFFFFF !important;
+}

@@ -1,0 +1,64 @@
+/* Padding & tombol area konten utama */
+[data-testid="stMainBlockContainer"] {
+    padding-top: 1rem !important;
+    padding-bottom: 0.5rem !important;
+
+    h1 { padding-top: 0 !important; margin-top: 0 !important; }
+
+    .stButton > button {
+        background: var(--hijau);
+        color: #fff;
+        border: 0;
+        border-radius: 12px;
+        padding: .55rem 1.4rem;
+        width: 100%;
+    }
+    .stButton > button p { color: #fff; }
+    .stButton > button:hover { background: #1E543C; }
+}
+
+.top-label { font-size: 11px; font-weight: 600; letter-spacing: .1em; color: var(--abu); margin-bottom: 2px; }
+.top-title { font-size: 22px; font-weight: 700; color: var(--teks); margin: 0; line-height: 1.2; }
+
+.hero-banner {
+    background: radial-gradient(circle at 80% 50%, #244F39 0%, var(--hijau) 55%, #0F291D 100%);
+    border-radius: 18px;
+    padding: 24px 32px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    margin: 8px 0 20px;
+}
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -50px;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    border: 36px solid rgba(255,255,255,.05);
+    pointer-events: none;
+}
+.hero-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .12em; color: var(--hijau-muda); margin-bottom: 8px; }
+.hero-heading { font-size: 28px; font-weight: 700; line-height: 1.2; max-width: 520px; margin: 0 0 8px; }
+.stApp p.hero-sub { font-size: 13.5px; color: #DCE5DF; max-width: 500px; line-height: 1.45; margin: 0; }
+
+.section-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .1em; color: var(--abu); margin-bottom: 4px; }
+.section-title { font-size: 17px; font-weight: 700; color: var(--teks); margin-bottom: 12px; }
+.empty-state { text-align: center; color: var(--abu); font-size: 14px; font-weight: 600; letter-spacing: .06em; padding: 60px 20px; }
+
+.kula-card {
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--garis);
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(21,62,44,.04);
+    margin-bottom: 10px;
+}
+.kula-top { background: #EBF3E6; padding: 18px 20px 16px; }
+.kula-icon { width: 34px; height: 34px; background: #fff; border-radius: 9px; display: grid; place-items: center; font-size: 16px; margin-bottom: 10px; box-shadow: 0 2px 6px rgba(0,0,0,.04); }
+.kula-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .1em; color: var(--abu); margin-bottom: 4px; }
+.kula-title { font-size: 17px; font-weight: 700; color: var(--teks); margin-bottom: 6px; }
+.stApp p.kula-desc { font-size: 13px; color: #5C6E63; line-height: 1.45; margin: 0; }
+.kula-caption { text-align: center; font-size: 11px; color: #9AA59F; margin: 4px 0 0; }
