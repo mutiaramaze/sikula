@@ -9,6 +9,9 @@ if "foto_limbah" not in st.session_state:
 if "buka_kamera" not in st.session_state:
     st.session_state.buka_kamera = False
 
+if st.button("", icon=":material/close:", key="btn_tutup", help="Kembali ke Beranda"):
+    st.switch_page("pages/homepage.py")
+
 # --- LAYOUT 2 KOLOM ---
 col_kiri, col_kanan = st.columns([1, 1.15], gap="large")
 
@@ -100,7 +103,7 @@ with col_kanan:
 
     st.write("")
     # 4. Tombol Submit
-    if st.button("Temukan cara pengolahan", use_container_width=True):
+    if st.button("Temukan cara pengolahan", type="primary", use_container_width=True):
         if not deskripsi.strip() and jumlah_foto == 0:
             st.warning("Unggah minimal 1 foto atau ceritakan kondisi limbahmu terlebih dahulu.")
         else:

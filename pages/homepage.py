@@ -4,15 +4,10 @@ with open("styles/homepage.css", encoding="utf-8") as f:
     st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
 # --- 1. HEADER ATAS ---
-col_head, col_btn = st.columns([5, 1.2], vertical_alignment="center")
-with col_head:
-    st.markdown("""
-        <div class="top-label">DASHBOARD SIKULA</div>
-        <div class="top-title">Mulai aksi baikmu</div>
-    """, unsafe_allow_html=True)
-with col_btn:
-    if st.button("＋ Input limbah", use_container_width=True):
-        st.switch_page("pages/input_limbah.py")
+st.markdown("""
+    <div class="top-label">DASHBOARD SIKULA</div>
+    <div class="top-title">Mulai aksi baikmu</div>
+""", unsafe_allow_html=True)
 
 # --- 2. HERO BANNER ---
 st.markdown("""
@@ -36,20 +31,23 @@ with col_kiri:
         <div class="empty-state">BELUM ADA LIMBAH YANG MAU KAMU KELOLA</div>
     """, unsafe_allow_html=True)
 
-with col_kanan:
-    st.markdown("""
-        <div class="kula-card">
-            <div class="kula-top">
-                <div class="kula-icon">💬</div>
-                <div class="kula-eyebrow">ASISTEN AI · KULA</div>
-                <div class="kula-title">Bingung limbah ini diapakan?</div>
-                <p class="kula-desc">
-                    Ceritakan atau foto limbahmu. KULA akan memberi panduan yang paling aman dan tepat.
-                </p>
-            </div>
-        </div>
-    """, unsafe_allow_html=True)
+    if st.button("Yuk kelola limbahmu disni", key="kelola_limbah"):
+        st.switch_page("pages/input_limbah.py")
 
-    if st.button("Tanya KULA", icon=":material/chat:", use_container_width=True):
-        st.toast("Membuka Asisten AI KULA...")
-    st.markdown('<div class="kula-caption">Respons personal dalam kurang dari 1 menit.</div>', unsafe_allow_html=True)
+with col_kanan:
+    with st.container(key="kula_card"):
+        st.markdown("""<div class="kula-top">
+        <img src="/app/static/images/kula.svg" class="kula-icon" alt="Ikon KULA">
+        <div class="kula-eyebrow">ASISTEN AI · KULA</div>
+        <div class="kula-title">Bingung limbah ini diapakan?</div>
+        <p class="kula-desc">
+        Ceritakan atau foto limbahmu. KULA akan memberi panduan yang paling aman dan tepat.
+        </p>
+        </div>""", unsafe_allow_html=True)
+
+        if st.button("Tanya KULA", key="tanya_kula", use_container_width=True):
+            st.toast("Membuka Asisten AI KULA...")
+
+        st.markdown('<div class="kula-caption">Respons personal dalam kurang dari 1 menit.</div>', unsafe_allow_html=True)
+
+        
