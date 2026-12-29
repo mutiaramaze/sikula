@@ -52,7 +52,94 @@ KELAS = [
             "Kementerian Lingkungan Hidup dan Kehutanan (KLHK) RI / SIPSN — Informasi dan kebijakan pengelolaan sampah organik rumah tangga.",
             "FAO (Food and Agriculture Organization) — Publikasi mengenai potensi *Hermetia illucens* (BSF) dalam pakan ternak dan pengurangan limbah pangan.",
         ],
-    }
+    },
+    {
+        "ikon": "🌱",
+        "warna": "#fff0d9",
+        "nama": "Pengomposan Skala Rumah",
+        "ket": "Mengubah sisa dapur dan daun kering menjadi pupuk alami yang menyuburkan tanah",
+        "latar_belakang": (
+            "Sampah organik rumah tangga—seperti sisa sayuran, kulit buah, dan dedaunan kering—"
+            "merupakan jenis limbah yang paling banyak dihasilkan setiap hari. Sayangnya, saat "
+            "tercampur dengan sampah lain dan dibuang ke Tempat Pembuangan Akhir (TPA), limbah ini "
+            "akan membusuk tanpa oksigen dan melepaskan gas metana. Pengomposan adalah proses "
+            "penguraian alami bahan organik oleh mikroorganisme (bakteri, jamur, dan organisme tanah) "
+            "dalam kondisi cukup udara dan lembap, sehingga menghasilkan humus atau pupuk kompos "
+            "yang aman bagi tanaman."
+        ),
+        "alasan": [
+            "**Mengurangi volume sampah dari sumbernya:** Dengan mengomposkan sisa dapur di rumah, porsi sampah yang harus diangkut dan dibuang ke TPA berkurang drastis setiap harinya.",
+            "**Mencegah emisi gas metana:** Penguraian aerob (dengan cukup oksigen) dalam proses pengomposan membantu mencegah terbentuknya gas metana yang biasa muncul dari tumpukan sampah organik di TPA.",
+            "**Memperbaiki kualitas tanah yang kritis:** Penggunaan pupuk kimia berlebihan dapat membuat tanah menjadi keras dan miskin unsur hara. Kompos membantu mengembalikan bahan organik alami ke dalam tanah.",
+            "**Praktis dan minim biaya:** Pengomposan bisa dilakukan di pekarangan kecil maupun menggunakan komposter tertutup (seperti ember bertumpuk atau takakura) di teras rumah.",
+        ],
+        "benefit": [
+            "**Menghasilkan pupuk organik gratis:** Kompos matang kaya akan nutrisi yang membantu akar tanaman tumbuh lebih kuat dan sehat.",
+            "**Meningkatkan daya serap air tanah:** Tanah yang dicampur kompos menjadi lebih gembur dan mampu menahan kelembapan lebih lama, sehingga frekuensi penyiraman bisa berkurang.",
+            "**Menghemat pengeluaran rumah tangga:** Mengurangi kebutuhan membeli pupuk kimia maupun media tanam tambahan untuk kebun atau tanaman hias di rumah.",
+            "**Tidak berbau jika dikelola dengan benar:** Dengan keseimbangan bahan hijau (basah/sisa sayur) dan bahan cokelat (kering/daun atau kardus polos) serta sirkulasi udara yang baik, kompos justru beraroma seperti tanah hutan yang segar.",
+        ],
+        "contoh_cocok": [
+            "Bahan hijau (kaya nitrogen): sisa sayur, kulit buah, potongan rumput segar, ampas kopi, dan ampas teh.",
+            "Bahan cokelat (kaya karbon): daun kering, ranting kecil, serbuk gergaji kayu alami, dan potongan kardus/kertas cokelat polos tanpa lapisan plastik.",
+            "Cangkang telur yang sudah dicuci dan diremukkan halus.",
+        ],
+        "contoh_tidak_cocok": [
+            "Sisa daging, tulang, ikan, dan produk susu (berpotensi memicu bau menyengat dan mengundang hama).",
+            "Minyak goreng bekas, lemak, atau sisa makanan yang sangat berminyak.",
+            "Kotoran hewan peliharaan (seperti kucing atau anjing) karena berisiko membawa parasit dan patogen.",
+            "Kertas berlapis lilin/plastik, puntung rokok, serta tanaman yang sedang terkena penyakit atau pestisida.",
+        ],
+        "sumber": [
+            "Kementerian Lingkungan Hidup dan Kehutanan (KLHK) RI / SIPSN — Panduan dan informasi pengelolaan sampah organik rumah tangga.",
+            "US Environmental Protection Agency (EPA) — *Composting at Home* (prinsip dasar keseimbangan bahan hijau dan cokelat serta manfaat kompos bagi tanah).",
+            "FAO (Food and Agriculture Organization) — Publikasi teknis pengomposan skala kecil (*On-farm Composting Methods*).",
+        ],
+    },
+    {
+        "ikon": "🧱",
+        "warna": "#e8effd",
+        "nama": "Pengolahan Plastik Jadi Ecobrick",
+        "ket": "Mengemas limbah plastik sekali pakai yang bersih dan kering menjadi bata ramah lingkungan",
+        "latar_belakang": (
+            "Plastik sekali pakai—seperti bungkus makanan ringan, kantong kresek, dan kemasan sachet—"
+            "merupakan salah satu jenis sampah anorganik yang paling sulit didaur ulang oleh industri "
+            "karena nilainya yang rendah dan sifatnya yang bercampur. Saat dibuang ke alam atau Tempat "
+            "Pembuangan Akhir (TPA), plastik membutuhkan ratusan tahun untuk terurai dan berisiko pecah "
+            "menjadi mikroplastik yang mencemari tanah serta perairan. Ecobrick adalah solusi sederhana "
+            "untuk 'mengunci' limbah plastik tersebut secara aman di dalam botol plastik bekas hingga "
+            "menjadi sangat padat dan kuat layaknya batu bata yang dapat digunakan kembali sebagai bahan bangunan modular."
+        ),
+        "alasan": [
+            "**Mencegah pencemaran dan mikroplastik:** Plastik yang dipadatkan di dalam botol tertutup rapat tidak akan terurai menjadi serpihan halus, tidak terbawa air hujan ke sungai, dan tidak mencemari tanah.",
+            "**Mengurangi bahaya pembakaran sampah:** Banyak rumah tangga membakar bungkus plastik karena tidak ada yang mau menampungnya, padahal asap pembakaran plastik melepaskan zat kimia beracun ke udara.",
+            "**Menangani plastik bernilai rendah:** Kemasan sachet berlapis aluminium atau bungkus camilan sering ditolak oleh pengepul dan bank sampah. Ecobrick menjadi wadah tepat untuk menyelamatkan jenis plastik ini.",
+            "**Sangat praktis dilakukan di rumah:** Tidak membutuhkan mesin, listrik, atau bahan kimia—hanya memerlukan botol plastik bekas, tongkat pemadat, dan disiplin memilah plastik bersih serta kering.",
+        ],
+        "benefit": [
+            "**Mengurangi volume sampah plastik di rumah:** Bungkus plastik yang tadinya memakan banyak ruang di tempat sampah dapat dipadatkan menjadi satu botol yang rapi.",
+            "**Menjadi bahan baku furnitur dan struktur modular:** Ecobrick yang sudah memenuhi standar kepadatan dapat dirangkai menjadi meja, bangku, pot pembatas taman, hingga dinding bangunan sederhana.",
+            "**Awet dan tahan lama:** Karena plastik terlindung di dalam botol, ecobrick tahan air, tidak mudah lapuk, dan dapat digunakan dalam jangka waktu bertahun-tahun.",
+            "**Meningkatkan kesadaran konsumsi plastik:** Proses mengumpulkan dan membersihkan plastik sendiri membuat kita lebih sadar seberapa banyak kemasan sekali pakai yang dihasilkan setiap minggu.",
+        ],
+        "contoh_cocok": [
+            "Plastik sekali pakai yang sudah dicuci bersih dan dikeringkan total.",
+            "Bungkus makanan ringan, mie instan, permen, dan kemasan sachet (kopi, sampo, detergen).",
+            "Kantong plastik/kresek bekas dan potongan plastik mika tipis.",
+            "Styrofoam bersih atau sedotan plastik yang sudah dipotong kecil-kecil agar mudah dipadatkan.",
+        ],
+        "contoh_tidak_cocok": [
+            "Plastik yang masih basah, berminyak, atau kotor oleh sisa makanan (memicu jamur dan gas di dalam botol).",
+            "Bahan organik seperti sisa makanan, kertas, tisu, atau daun kering.",
+            "Material berbahaya atau tajam seperti kaca, logam, paku, dan baterai bekas.",
+            "Botol yang tidak padat (masih empuk saat ditekan) karena tidak aman digunakan sebagai bahan bangunan.",
+        ],
+        "sumber": [
+            "Global Ecobrick Alliance (GEA) — *Ecobrick Guide & Standards* (standar kepadatan, kebersihan, dan prinsip penguncian plastik).",
+            "Kementerian Lingkungan Hidup dan Kehutanan (KLHK) RI / SIPSN — Informasi komposisi dan pengelolaan sampah plastik rumah tangga.",
+            "UNEP (United Nations Environment Programme) — Publikasi dampak pencemaran plastik sekali pakai dan mikroplastik terhadap ekosistem.",
+        ],
+    },
 ]
 
 
