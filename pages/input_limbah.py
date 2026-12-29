@@ -1,5 +1,10 @@
 import streamlit as st
 
+from backend.auth import require_login
+from backend.limbah import simpan_limbah
+
+require_login()
+
 with open("styles/input_limbah.css", encoding="utf-8") as f:
     st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
@@ -104,5 +109,27 @@ with col_kanan:
         if not deskripsi.strip() and jumlah_foto == 0:
             st.warning("Unggah minimal 1 foto atau ceritakan kondisi limbahmu terlebih dahulu.")
         else:
-            st.success(f"Data diterima! Kategori: **{kategori}**, Berat: **{berat} kg**, Kondisi: **{kondisi}**.")
-            # TODO: sambungkan ke AI (KULA) & simpan ke database PostgreSQL
+            semua_foto = list(uploaded_files or []) + st.session_state.foto_limbah
+            simpan_limbah(
+                st.session_state.user_id, kategori, deskripsi, berat, kondisi, semua_foto
+            )
+            st.session_state.foto_limbah = []
+            st.success("Data limbah berhasil disimpan.")
+            contoh = {
+                "Plastik": ["Cuci dan keringkan plastik.",
+                            "Pisahkan menurut jenisnya.",
+                            "Jadikan pot atau setor ke bank sampah."],
+                "Organik": ["Potong kecil-kecil sisa organik.",
+                            "Campur dengan daun kering di wadah berlubang.",
+                            "Aduk berkala sampai menjadi kompos."],
+                "Elektronik": ["Jangan dibongkar atau dibakar.",
+                               "Simpan di tempat kering.",
+                               "Serahkan ke tempat pengumpulan limbah elektronik."],
+                "Lainnya": ["Bersihkan barang dari tanah dan air.",
+                            "Untuk ban bekas, bisa dijadikan pot atau tempat duduk. Jangan dibakar.",
+                            "Kalau tidak dipakai, serahkan ke pengepul."],
+            }
+
+            st.subheader("Cara pengolahan (contoh)")
+            for nomor, langkah in enumerate(contoh[kategori], start=1):
+                st.write(f"{nomor}. {langkah}")
