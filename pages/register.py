@@ -1,5 +1,7 @@
 import streamlit as st
 
+from backend.auth import register_user
+
 with open("styles/auth.css", encoding="utf-8") as f:
     st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
@@ -78,7 +80,10 @@ with kanan:
                 elif password != konfirmasi:
                     st.error("Konfirmasi kata sandi tidak cocok.")
                 else:
-                    st.success(f"Akun {nama} siap dibuat!")
+                    if register_user(nama, email, password):
+                        st.success("Akun berhasil dibuat. Silakan masuk.")
+                    else:
+                        st.error("Email sudah terdaftar.")
 
         st.markdown('<hr class="garis-pemisah" />', unsafe_allow_html=True)
         teks_footer, link_footer = st.columns([1.4, 0.6], gap="small")
