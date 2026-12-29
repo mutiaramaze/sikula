@@ -1,5 +1,7 @@
 import streamlit as st
 
+from backend.auth import login_user
+
 with open("styles/auth.css", encoding="utf-8") as f:
     st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
@@ -71,7 +73,15 @@ with kanan:
                 elif password == "":
                     st.error("Kata sandi wajib diisi.")
                 else:
-                    st.switch_page("pages/homepage.py")
+                    user = login_user(email, password)
+                    if user is None:
+                        st.error("Email atau kata sandi salah.")
+                    else:
+                        st.session_state.user_id = user["id"]
+                        st.session_state.nama = user["name"]
+                        st.session_state.email = user["email"]
+                        st.switch_page("pages/homepage.py")
+                    
 
         st.markdown('<hr class="garis-pemisah" />', unsafe_allow_html=True)
         teks_footer, link_footer = st.columns([1.4, 0.6], gap="small")
