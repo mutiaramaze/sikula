@@ -1,0 +1,376 @@
+/* Beri ruang agar judul tidak tertutup bar atas Streamlit */
+/* Sembunyikan toolbar (Deploy, menu titik tiga) dan bar atas Streamlit */
+header[data-testid="stHeader"],
+[data-testid="stToolbar"],
+[data-testid="stDecoration"],
+#MainMenu {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Atur ulang jarak atas setelah header disembunyikan */
+.block-container,
+[data-testid="stMainBlockContainer"],
+[data-testid="stAppViewBlockContainer"] {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+    max-width: 1200px !important;
+}
+.block-container,
+[data-testid="stMainBlockContainer"],
+[data-testid="stAppViewBlockContainer"] {
+    padding-top: 3.5rem !important;
+    padding-bottom: 2rem !important;
+    max-width: 1200px !important;
+}
+.ra-summary-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #EFF3EE;
+}
+.ra-summary-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: #F2F6F1;
+    color: #1A3E2D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+[data-testid="stElementContainer"]:has(style) {
+    display: none !important;
+}
+
+/* Header */
+.ra-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5C6F64;
+    margin: 0 0 2px 0;
+}
+.ra-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1A3E2D;
+    margin: 0 0 18px 0;
+    line-height: 1.2;
+}
+
+/* Kartu Umum */
+.ra-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5ECE5;
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+}
+
+/* Section Label */
+.ra-section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #6B7E72;
+    margin: 0 0 10px 0;
+}
+
+/* Kartu Kategori Hero */
+.ra-hero {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.ra-hero-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+    background-color: #E6F0DF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    flex-shrink: 0;
+}
+.ra-hero-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1A3E2D;
+    margin: 0 0 4px 0;
+}
+.ra-hero-sub {
+    font-size: 13.5px;
+    color: #5A6B62;
+    margin: 0 0 10px 0;
+}
+.ra-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.ra-meta-pill {
+    font-size: 12px;
+    font-weight: 600;
+    color: #2B4236;
+    background-color: #F3F6F2;
+    border: 1px solid #E0E7DF;
+    border-radius: 999px;
+    padding: 4px 12px;
+}
+
+/* Rekomendasi Pengolahan */
+.ra-rekom-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background-color: #F6F9F5;
+    border: 1px solid #DCE5DC;
+    border-radius: 14px;
+    padding: 16px;
+}
+.ra-rekom-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background-color: #1A3E2D;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+.ra-rekom-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #111815;
+    margin: 0 0 4px 0;
+}
+.ra-rekom-desc {
+    font-size: 13px;
+    color: #4A5A52;
+    margin: 0 0 10px 0;
+    line-height: 1.45;
+}
+.ra-badge-soft {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #1A3E2D;
+    background-color: #E6F0DF;
+    border-radius: 999px;
+    padding: 4px 12px;
+}
+
+/* Alat & Bahan (tanpa ikon) */
+.ra-sub-heading {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #1A3E2D;
+    margin: 0 0 12px 0;
+}
+.ra-group-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #4A5A52;
+    margin: 10px 0 8px 0;
+}
+.ra-chip-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.ra-chip {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #1E2923;
+    background-color: #F4F7F3;
+    border: 1px solid #DDE5DC;
+    border-radius: 999px;
+    padding: 6px 14px;
+}
+
+/* Kartu Potensi Nilai Ekonomi */
+.ra-ekonomi-card {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #E5ECE5;
+    background-color: #FFFFFF;
+    margin-bottom: 16px;
+}
+.ra-ekonomi-top {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #143A29 0%, #1C4D36 100%);
+    color: #FFFFFF;
+    padding: 20px 22px;
+}
+
+/* Lingkaran dekoratif kanan atas */
+.ra-ekonomi-top::before {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.06);
+    top: -65px;
+    right: -45px;
+}
+
+.ra-ekonomi-top::after {
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.05);
+    bottom: -45px;
+    right: 65px;
+}
+
+/* Pastikan teks tetap berada di atas lingkaran */
+.ra-ekonomi-top p {
+    position: relative;
+    z-index: 1;
+}
+.ra-ekonomi-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #B7D4C3;
+    margin: 0 0 4px 0;
+}
+.ra-ekonomi-value {
+    font-size: 28px;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin: 0 0 6px 0;
+}
+.ra-ekonomi-desc {
+    font-size: 13px;
+    color: #DCECE2;
+    margin: 0;
+    line-height: 1.45;
+}
+.ra-ekonomi-bottom {
+    padding: 18px 22px;
+}
+.ra-opsi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+.ra-opsi-item {
+    border: 1px solid #E5ECE5;
+    border-radius: 12px;
+    padding: 14px;
+    background-color: #FAFBF9;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.ra-opsi-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #111815;
+    margin: 0 0 6px 0;
+}
+.ra-opsi-desc {
+    font-size: 12px;
+    color: #55665D;
+    margin: 0 0 10px 0;
+    line-height: 1.4;
+}
+.ra-opsi-pill {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1A3E2D;
+    background-color: #E6F0DF;
+    border-radius: 999px;
+    padding: 3px 10px;
+}
+
+/* Panel Ringkasan Kanan */
+.ra-summary-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: #1A3E2D;
+    margin: 0 0 14px 0;
+}
+.ra-summary-item {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #EFF3EE;
+}
+.ra-summary-key {
+    font-size: 11.5px;
+    color: #6B7E72;
+    margin: 0 0 2px 0;
+}
+.ra-summary-val {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #111815;
+    margin: 0;
+}
+.ra-step-list {
+    margin: 8px 0 16px 0;
+}
+.ra-step-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    color: #36473E;
+    margin-bottom: 8px;
+}
+.ra-step-num {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #E6F0DF;
+    color: #1A3E2D;
+    font-size: 11px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Tombol Aksi Kanan */
+.ra-btn-primary .stButton > button {
+    background-color: #123625 !important;
+    color: #FFFFFF !important;
+    border-radius: 999px !important;
+    font-weight: 600 !important;
+    font-size: 13.5px !important;
+    padding: 0.6rem 1rem !important;
+    border: none !important;
+}
+.ra-btn-primary .stButton > button:hover {
+    background-color: #1C4D36 !important;
+}
+.ra-btn-secondary .stButton > button {
+    background-color: #FFFFFF !important;
+    color: #1A3E2D !important;
+    border: 1.5px solid #C8D5C9 !important;
+    border-radius: 999px !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    padding: 0.55rem 1rem !important;
+}
+.ra-btn-secondary .stButton > button:hover {
+    background-color: #F4F7F3 !important;
+}
