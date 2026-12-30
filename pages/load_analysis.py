@@ -98,7 +98,7 @@ if not st.session_state.get("analisis_selesai", False):
     )
     time.sleep(0.5)
 
-    st.switch_page("pages/sum_analysis.py")
+    st.switch_page("pages/ringkasan_analisis.py")
 else:
     placeholder.markdown(
         render_kartu(len(LANGKAH), 100, selesai=True),
