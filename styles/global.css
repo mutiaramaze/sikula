@@ -5,6 +5,8 @@
     --teks: #111815;
     --abu: #64706A;
     --garis: #ECEFE8;
+    --hijau-hover: #1E543C;
+    --hijau-lembut: #EBF3E6;
 }
 
 html, body, .stApp, [data-testid="stAppViewContainer"] {

@@ -107,5 +107,13 @@ with col_kanan:
         if not deskripsi.strip() and jumlah_foto == 0:
             st.warning("Unggah minimal 1 foto atau ceritakan kondisi limbahmu terlebih dahulu.")
         else:
-            st.success(f"Data diterima! Kategori: **{kategori}**, Berat: **{berat} kg**, Kondisi: **{kondisi}**.")
+            st.session_state["data_limbah"] = {
+                "kategori": kategori,
+                "berat": berat,
+                "kondisi": kondisi,
+                "deskripsi": deskripsi,
+                "jumlah_foto": jumlah_foto
+            }
+            st.session_state["analisis_selesai"] = False
+            st.switch_page("pages/load_analysis.py")
             # TODO: sambungkan ke AI (KULA) & simpan ke database PostgreSQL

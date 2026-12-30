@@ -16,6 +16,8 @@ register = st.Page("pages/register.py", title="Daftar - Sikula Smart Waste", url
 login = st.Page("pages/login.py", title="Masuk - Sikula Smart Waste", url_path="login")
 homepage = st.Page("pages/homepage.py", title="homepage", url_path="homepage")
 input_limbah = st.Page("pages/input_limbah.py", title="Input Limbah", url_path="input_limbah")
+load_analysis = st.Page("pages/load_analysis.py", title= "Analisis KULA", url_path="load_analysis")
+sum_analysis = st.Page("pages/sum_analysis.py", title="Ringkasan Analisis", url_path="ringkasan_analisis")
 history = st.Page("pages/history.py", title="history", url_path="history")
 education = st.Page("pages/education.py", title="education", url_path="education")
 settings = st.Page("pages/settings.py", title="Pengaturan", url_path="settings")

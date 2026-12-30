@@ -1,0 +1,118 @@
+.kula-wrap { display: flex; justify-content: center; padding: 24px 0 12px; }
+
+.kula-box {
+    width: 100%;
+    max-width: 520px;
+    background: #fff;
+    border: 1px solid var(--garis);
+    border-radius: 22px;
+    padding: 36px 32px 28px;
+    box-shadow: 0 14px 36px rgba(21, 62, 44, 0.06);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Ikon KULA + ring animasi */
+.kula-orb {
+    position: relative;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #fff;
+    border: 1.5px solid var(--garis);
+    display: grid;
+    place-items: center;
+    box-shadow: 0 6px 18px rgba(21, 62, 44, 0.08);
+}
+
+.kula-ring {
+    position: absolute;
+    inset: -7px;
+    border-radius: 50%;
+    border: 2px solid var(--hijau-muda);
+    animation: kulaPulse 1.6s ease-out infinite;
+}
+
+.kula-orb.done .kula-ring { border-color: var(--hijau); animation: none; opacity: 0.35; }
+.kula-logo { width: 36px; height: 36px; object-fit: contain; display: block; }
+
+/* Header & chip ringkasan input */
+.kula-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--hijau-lembut);
+    color: var(--hijau);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 12px;
+}
+
+h2.kula-heading { color: var(--teks); font-size: 22px; font-weight: 800; line-height: 1.25; margin: 0 0 8px; padding: 0; }
+.stApp p.kula-sub { color: var(--abu); font-size: 13.5px; line-height: 1.5; margin: 0 0 16px; }
+
+.kula-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 22px; }
+.kula-chips span {
+    background: #FCFCF9;
+    border: 1px solid var(--garis);
+    color: var(--teks);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+
+/* Progress bar */
+.kula-progress-head { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: var(--abu); margin-bottom: 6px; }
+.kula-progress-track { width: 100%; height: 8px; background: var(--garis); border-radius: 999px; overflow: hidden; margin-bottom: 20px; }
+.kula-progress-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--hijau), var(--hijau-muda)); transition: width 0.55s ease; }
+
+/* Daftar langkah */
+.kula-steps { display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.kula-step {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 1px solid var(--garis);
+    background: #FCFCF9;
+}
+.kula-step.active { background: var(--hijau-lembut); border-color: var(--hijau-muda); }
+.kula-step.done { background: #fff; border-color: #D2DFC9; }
+.kula-step.pending { opacity: 0.55; }
+
+.kula-step-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    font-size: 12px;
+    font-weight: 700;
+    background: var(--garis);
+    color: var(--abu);
+}
+.kula-step.active .kula-step-icon { background: #fff; border: 2px solid var(--hijau); }
+.kula-step.done .kula-step-icon { background: var(--hijau); color: #fff; }
+
+.kula-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--hijau); animation: kulaBlink 1s ease-in-out infinite; }
+.kula-step-title { font-size: 13.5px; font-weight: 700; color: var(--teks); line-height: 1.25; }
+.kula-step-desc { font-size: 12px; color: var(--abu); margin-top: 2px; }
+
+@keyframes kulaPulse {
+    0%   { transform: scale(0.95); opacity: 0.85; }
+    100% { transform: scale(1.24); opacity: 0; }
+}
+@keyframes kulaBlink {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%      { opacity: 0.35; transform: scale(0.75); }
+}
+
+@media (max-width: 640px) {
+    .kula-box { padding: 28px 20px 22px; border-radius: 18px; }
+    h2.kula-heading { font-size: 19px; }
+}
