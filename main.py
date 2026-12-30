@@ -24,7 +24,7 @@ settings = st.Page("pages/settings.py", title="Pengaturan", url_path="settings")
 detail_pengolahan = st.Page("pages/detail_pengolahan.py", title="Detail Pengolahan", url_path="detail_pengolahan")
 
 pg = st.navigation(
-    [register, login, homepage, input_limbah, history, detail_pengolahan, education, settings,ringkasan_analisis],
+    [register, login, homepage, input_limbah,sum_analysis,load_analysis, history, detail_pengolahan, education, settings,ringkasan_analisis],
     position="hidden",
 )
 if pg != register and pg != login:
