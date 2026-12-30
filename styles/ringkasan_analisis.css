@@ -246,7 +246,7 @@ header[data-testid="stHeader"],
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: #B7D4C3;
+    color: var(--hijau-muda);
     margin: 0 0 4px 0;
 }
 .ra-ekonomi-value {
@@ -349,28 +349,14 @@ header[data-testid="stHeader"],
     flex-shrink: 0;
 }
 
-/* Tombol Aksi Kanan */
-.ra-btn-primary .stButton > button {
-    background-color: #123625 !important;
-    color: #FFFFFF !important;
-    border-radius: 999px !important;
-    font-weight: 600 !important;
-    font-size: 13.5px !important;
-    padding: 0.6rem 1rem !important;
+.st-key-ra-btn-primary button {
+    background: #123625 !important;
+    color: #fff !important;
     border: none !important;
 }
-.ra-btn-primary .stButton > button:hover {
-    background-color: #1C4D36 !important;
-}
-.ra-btn-secondary .stButton > button {
-    background-color: #FFFFFF !important;
-    color: #1A3E2D !important;
-    border: 1.5px solid #C8D5C9 !important;
-    border-radius: 999px !important;
-    font-weight: 600 !important;
-    font-size: 13px !important;
-    padding: 0.55rem 1rem !important;
-}
-.ra-btn-secondary .stButton > button:hover {
-    background-color: #F4F7F3 !important;
+
+.st-key-ra-btn-secondary button {
+    background: #ffffff !important;
+    color: #cc0909 !important;
+    border: 1px solid #C8D5C9 !important;
 }

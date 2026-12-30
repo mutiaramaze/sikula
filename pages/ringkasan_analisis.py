@@ -200,14 +200,12 @@ with col_kanan:
         </div>""",
         unsafe_allow_html=True,
     )
-    st.markdown('<div class="ra-btn-primary">', unsafe_allow_html=True)
-    if st.button("Setujui & Lanjutkan →", use_container_width=True):
+    with st.container(key="ra-btn-primary"):
+        if st.button("Setujui & Lanjutkan", use_container_width=True):
         # TODO: Simpan pilihan ke backend / PostgreSQL lalu arahkan ke detail pengolahan
-        st.switch_page("pages/detail_pengolahan.py")
-    st.markdown("</div>", unsafe_allow_html=True)
+            st.switch_page("pages/detail_pengolahan.py")
 
-    st.markdown('<div class="ra-btn-secondary">', unsafe_allow_html=True)
-    if st.button("Tidak Setuju · Cari Opsi Lain", use_container_width=True):
-        st.toast("Memuat opsi pengolahan lain...")
+    with st.container(key="ra-btn-secondary"):
+        if st.button("Tidak Setuju · Cari Opsi Lain", use_container_width=True):
+            st.toast("Memuat opsi pengolahan lain...")
         # TODO: Panggil backend untuk rekomendasi alternatif
-    st.markdown("</div>", unsafe_allow_html=True)

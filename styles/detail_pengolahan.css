@@ -1,148 +1,272 @@
-/* Rapatkan jarak atas konten utama */
-.block-container,
-[data-testid="stMainBlockContainer"],
-[data-testid="stAppViewBlockContainer"] {
-    padding-top: 1rem !important;
-    padding-bottom: 1rem !important;
+/* --- 1. KARTU RINGKASAN ATAS --- */
+.st-key-summary_card {
+    background: #FFFFFF;
+    border: 1px solid var(--garis);
+    border-radius: 18px;
+    padding: 22px 26px 20px;
+    box-shadow: inset 4px 0 0 var(--hijau), 0 4px 16px rgba(21, 62, 44, 0.04);
+    margin-bottom: 18px;
+    gap: 0 !important;
 }
 
-/* Hilangkan celah kosong dari elemen <style> */
-[data-testid="stElementContainer"]:has(style) {
-    display: none !important;
-}
-
-.detail-title {
-    font-size: 30px;
-    font-weight: 700;
-    color: #1A3E2D;
-    margin: 0 0 6px 0;
-    line-height: 1.2;
-}
-.detail-subtitle {
-    font-size: 14px;
-    color: #7D8B84;
-    margin-bottom: 12px;
-}
-
-/* Progress Bar */
-.detail-progress-track {
-    width: 100%;
-    height: 8px;
-    background-color: #DCE3DC;
-    border-radius: 999px;
-    overflow: hidden;
-    margin-bottom: 20px;
-}
-.detail-progress-fill {
-    height: 100%;
-    background-color: #1F7A4C;
-    border-radius: 999px;
-    transition: width 0.25s ease;
-}
-
-/* Deskripsi & Estimasi */
-.detail-desc {
-    font-size: 15px;
-    color: #1E2923;
-    font-weight: 600;
-    line-height: 1.55;
-    margin-bottom: 10px;
-    max-width: 100%;
-}
-.detail-estimate {
-    font-size: 15px;
-    color: #1E2923;
-    font-weight: 700;
-    margin-bottom: 22px;
-}
-
-/* Kartu Langkah - Umum */
-.step-card {
-    border-radius: 16px;
-    padding: 20px 22px;
-    margin-bottom: 16px;
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    min-height: 120px;
-}
-.step-card.done {
-    background-color: #FFFFFF;
-    border: 1px solid #EAEFEA;
-}
-.step-card.current {
-    background-color: #E6F0DF;
-    border: 1.5px solid #1A3E2D;
-}
-.step-card.pending {
-    background-color: #FFFFFF;
-    border: 1px solid #EAEFEA;
-}
-
-/* Badge Nomor / Centang */
-.step-badge {
-    width: 30px;
-    height: 30px;
-    border-radius: 50%;
+.dp-sum-top {
     display: flex;
     align-items: center;
-    justify-content: center;
-    font-size: 13px;
-    font-weight: 700;
-    flex-shrink: 0;
-    margin-top: 2px;
-}
-.step-badge.done,
-.step-badge.current {
-    background-color: #1A3E2D;
-    color: #FFFFFF;
-}
-.step-badge.pending {
-    background-color: #FFFFFF;
-    color: #1A3E2D;
-    border: 1.5px solid #1A3E2D;
+    gap: 16px;
+    margin-bottom: 18px;
 }
 
-/* Konten Teks Kartu */
-.step-body {
+.dp-sum-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: #EEF2EB;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.dp-sum-main {
     flex: 1;
     min-width: 0;
 }
-.step-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 8px;
-    margin-bottom: 6px;
-}
-.step-title {
-    font-size: 15.5px;
+
+.dp-sum-eyebrow {
+    font-size: 11px;
     font-weight: 700;
-    color: #111815;
-    line-height: 1.3;
-}
-.step-status {
-    font-size: 12.5px;
-    color: #6B7E72;
-    font-weight: 500;
-    white-space: nowrap;
-}
-.step-text {
-    font-size: 13.5px;
-    color: #4A5A52;
-    line-height: 1.5;
+    letter-spacing: 0.08em;
+    color: var(--hijau);
+    margin-bottom: 3px;
 }
 
-/* Tombol Selesai Pengolahan (pill) */
-.finish-btn .stButton > button {
-    background-color: #123625 !important;
-    color: #FFFFFF !important;
-    border-radius: 999px !important;
-    padding: 0.65rem 1.5rem !important;
-    font-size: 14px !important;
-    font-weight: 600 !important;
-    border: none !important;
+.dp-sum-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--teks);
+    line-height: 1.25;
+    margin-bottom: 8px;
 }
-.finish-btn .stButton > button:hover {
-    background-color: #1C4D36 !important;
+
+.dp-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.dp-chip {
+    padding: 3px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #F6F8F4;
+    border: 1px solid var(--garis);
+    color: #2B3630;
+}
+
+.dp-chip.green {
+    background: var(--hijau-lembut, #EBF3E6);
+    border-color: #CBE0C4;
+    color: var(--hijau);
+}
+
+.dp-prog-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--teks);
+    margin-bottom: 7px;
+}
+
+.dp-prog-track {
+    width: 100%;
+    height: 8px;
+    border-radius: 999px;
+    background: #ECEFE8;
+    overflow: hidden;
+}
+
+.dp-prog-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--hijau);
+    transition: width 0.3s ease;
+}
+
+/* --- 2. KARTU LANGKAH --- */
+[class*="st-key-step_card_"] {
+    background: #FFFFFF;
+    border: 1px solid var(--garis);
+    border-radius: 16px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 10px rgba(21, 62, 44, 0.03);
+    gap: 12px !important;
+}
+
+[class*="st-key-step_card_"]:has(.is-active) {
+    border: 1.5px solid var(--hijau-muda) !important;
+}
+
+[class*="st-key-step_card_"]:has(.is-done) {
+    background: #FAFDF8 !important;
+    border-color: #C9DEC7 !important;
+}
+
+.dp-step-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.dp-badge {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    background: #FFFFFF;
+    border: 1.5px solid #DCE3DC;
+    color: var(--abu);
+}
+
+.dp-badge.is-active {
+    background: #EDF4EA;
+    border-color: var(--hijau);
+    color: var(--hijau);
+}
+
+.dp-badge.is-done {
+    background: var(--hijau);
+    border-color: var(--hijau);
+    color: #FFFFFF;
+}
+
+.dp-step-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.dp-step-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--teks);
+    line-height: 1.3;
+    margin-bottom: 3px;
+}
+
+.dp-step-desc {
+    font-size: 13px;
+    color: var(--abu);
+    line-height: 1.45;
+}
+
+/* --- 3. TOMBOL TANDAI SELESAI / SELESAI --- */
+[class*="st-key-btn_done_"] button {
+    background: var(--hijau) !important;
+    border: 0 !important;
+    border-radius: 999px !important;
+    color: #FFFFFF !important;
+    min-height: 36px !important;
+    padding: 0.38rem 1.15rem !important;
+    white-space: nowrap !important;
+}
+[class*="st-key-btn_done_"] button p {
+    color: #FFFFFF !important;
+    font-size: 12.5px !important;
+    font-weight: 600 !important;
+}
+[class*="st-key-btn_done_"] button:hover {
+    background: var(--hijau-hover, #1E543C) !important;
+}
+
+[class*="st-key-btn_undo_"] button {
+    background: var(--hijau-lembut, #EBF3E6) !important;
+    border: 1px solid #B6CFAF !important;
+    border-radius: 999px !important;
+    color: var(--hijau) !important;
+    min-height: 36px !important;
+    padding: 0.38rem 1.15rem !important;
+    white-space: nowrap !important;
+}
+[class*="st-key-btn_undo_"] button p {
+    color: var(--hijau) !important;
+    font-size: 12.5px !important;
+    font-weight: 600 !important;
+}
+
+/* --- 4. KOTAK DASHED UNGGAH BUKTI (DALAM LANGKAH 4) --- */
+.st-key-bukti_box {
+    background: #F1F6EE;
+    border: 1px dashed #7EA87B;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin: 12px 0 0 46px;
+    width: calc(100% - 46px) !important;
+    box-sizing: border-box;
+    gap: 0 !important;
+}
+
+.dp-bukti-text {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #243A2D;
+    line-height: 1.4;
+}
+
+.st-key-btn_upload_foto button,
+.st-key-btn_foto_contoh button {
+    background: #FFFFFF !important;
+    border: 1px solid #CFD8CE !important;
+    border-radius: 9px !important;
+    color: var(--teks) !important;
+    min-height: 34px !important;
+    padding: 0.3rem 0.75rem !important;
+    white-space: nowrap !important;
+}
+.st-key-btn_upload_foto button p,
+.st-key-btn_foto_contoh button p {
+    color: var(--teks) !important;
+    font-size: 12.5px !important;
+    font-weight: 600 !important;
+}
+.st-key-btn_upload_foto button:hover,
+.st-key-btn_foto_contoh button:hover {
+    background: #F4F8F2 !important;
+    border-color: #7EA87B !important;
+}
+
+.st-key-uploader_bukti_step,
+.st-key-contoh_panel,
+.st-key-preview_bukti {
+    margin: 10px 0 0 46px;
+    width: calc(100% - 46px) !important;
+}
+
+@media (max-width: 768px) {
+    .st-key-bukti_box,
+    .st-key-uploader_bukti_step,
+    .st-key-contoh_panel,
+    .st-key-preview_bukti {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+    .dp-sum-top {
+        align-items: flex-start;
+    }
+    .dp-sum-title {
+        font-size: 17px;
+    }
+}
+
+.st-key-tutup{
+    position: fixed !important;
+    top: 22px;
+    right: 18px;
+    width: fit-content !important;
+    margin: 0 !important;
+    z-index: 999999;
 }

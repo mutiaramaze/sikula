@@ -67,7 +67,7 @@ h2.kula-heading { color: var(--teks); font-size: 22px; font-weight: 800; line-he
 /* Progress bar */
 .kula-progress-head { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: var(--abu); margin-bottom: 6px; }
 .kula-progress-track { width: 100%; height: 8px; background: var(--garis); border-radius: 999px; overflow: hidden; margin-bottom: 20px; }
-.kula-progress-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--hijau), var(--hijau-muda)); transition: width 0.55s ease; }
+.kula-progress-fill { height: 100%; border-radius: 999px; background: var(--hijau); transition: width 0.55s ease; }
 
 /* Daftar langkah */
 .kula-steps { display: flex; flex-direction: column; gap: 10px; text-align: left; }

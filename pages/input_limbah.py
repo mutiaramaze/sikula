@@ -107,13 +107,19 @@ with col_kanan:
         if not deskripsi.strip() and jumlah_foto == 0:
             st.warning("Unggah minimal 1 foto atau ceritakan kondisi limbahmu terlebih dahulu.")
         else:
+            semua_foto = (list(uploaded_files or []) + list(st.session_state.foto_limbah))[:4]
+            foto_data = [{"bytes": f.getvalue()} for f in semua_foto]
             st.session_state["data_limbah"] = {
                 "kategori": kategori,
                 "berat": berat,
                 "kondisi": kondisi,
                 "deskripsi": deskripsi,
-                "jumlah_foto": jumlah_foto
+                "jumlah_foto": len(foto_data),
+                "foto": foto_data
             }
+            st.session_state.pop("rekomendasi_aktif", None)
+            st.session_state.pop("langkah_selesai", None)
+            st.session_state.foto_limbah = []
+            st.session_state.buka_kamera = False
             st.session_state["analisis_selesai"] = False
             st.switch_page("pages/load_analysis.py")
-            # TODO: sambungkan ke AI (KULA) & simpan ke database PostgreSQL

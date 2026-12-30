@@ -92,10 +92,13 @@
     background-color: #FFFFFF !important;
 }
 
-@media (max-width: 768px) {
-    .st-key-btn_tutup { position: fixed !important; top: 22px; right: 18px; margin: 0 !important; z-index: 999990; }
+.st-key-btn_tutup{
+    position: fixed !important;
+    top: 22px;
+    right: 18px;
+    width: fit-content !important;
+    margin: 0 !important;
+    z-index: 999999;
 }
-.st-key-btn_tutup button { border: 0; background: transparent; padding: 0; min-height: 0; color: #111815; }
-.st-key-btn_tutup { width: fit-content !important; margin-left: auto !important; }
 .st-key-uploader_limbah [data-testid="stFileUploaderDropzone"] { display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important; text-align: center !important; gap: 6px; }
 .st-key-uploader_limbah [data-testid="stFileUploaderDropzoneInstructions"] { display: flex !important; flex-direction: column !important; align-items: center !important; margin: 0 !important; text-align: center !important; }
