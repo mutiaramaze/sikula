@@ -52,3 +52,7 @@ def render_sidebar(
 </a>""",
             unsafe_allow_html=True,
         )
+
+        if st.button("Keluar", icon=":material/logout:", key="btn_logout", use_container_width=True):
+            st.session_state.clear()
+            st.switch_page("pages/login.py")

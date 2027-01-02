@@ -1,10 +1,5 @@
 import streamlit as st
 
-from backend.auth import require_login
-from backend.limbah import simpan_limbah
-
-require_login()
-
 with open("styles/input_limbah.css", encoding="utf-8") as f:
     st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
@@ -13,6 +8,9 @@ if "foto_limbah" not in st.session_state:
     st.session_state.foto_limbah = []
 if "buka_kamera" not in st.session_state:
     st.session_state.buka_kamera = False
+
+if st.button("", icon=":material/close:", key="btn_tutup", help="Kembali ke Beranda"):
+    st.switch_page("pages/homepage.py")
 
 # --- LAYOUT 2 KOLOM ---
 col_kiri, col_kanan = st.columns([1, 1.15], gap="large")
@@ -105,31 +103,23 @@ with col_kanan:
 
     st.write("")
     # 4. Tombol Submit
-    if st.button("Temukan cara pengolahan", use_container_width=True):
+    if st.button("Temukan cara pengolahan", type="primary", use_container_width=True):
         if not deskripsi.strip() and jumlah_foto == 0:
             st.warning("Unggah minimal 1 foto atau ceritakan kondisi limbahmu terlebih dahulu.")
         else:
-            semua_foto = list(uploaded_files or []) + st.session_state.foto_limbah
-            simpan_limbah(
-                st.session_state.user_id, kategori, deskripsi, berat, kondisi, semua_foto
-            )
-            st.session_state.foto_limbah = []
-            st.success("Data limbah berhasil disimpan.")
-            contoh = {
-                "Plastik": ["Cuci dan keringkan plastik.",
-                            "Pisahkan menurut jenisnya.",
-                            "Jadikan pot atau setor ke bank sampah."],
-                "Organik": ["Potong kecil-kecil sisa organik.",
-                            "Campur dengan daun kering di wadah berlubang.",
-                            "Aduk berkala sampai menjadi kompos."],
-                "Elektronik": ["Jangan dibongkar atau dibakar.",
-                               "Simpan di tempat kering.",
-                               "Serahkan ke tempat pengumpulan limbah elektronik."],
-                "Lainnya": ["Bersihkan barang dari tanah dan air.",
-                            "Untuk ban bekas, bisa dijadikan pot atau tempat duduk. Jangan dibakar.",
-                            "Kalau tidak dipakai, serahkan ke pengepul."],
+            semua_foto = (list(uploaded_files or []) + list(st.session_state.foto_limbah))[:4]
+            foto_data = [{"bytes": f.getvalue()} for f in semua_foto]
+            st.session_state["data_limbah"] = {
+                "kategori": kategori,
+                "berat": berat,
+                "kondisi": kondisi,
+                "deskripsi": deskripsi,
+                "jumlah_foto": len(foto_data),
+                "foto": foto_data
             }
-
-            st.subheader("Cara pengolahan (contoh)")
-            for nomor, langkah in enumerate(contoh[kategori], start=1):
-                st.write(f"{nomor}. {langkah}")
+            st.session_state.pop("rekomendasi_aktif", None)
+            st.session_state.pop("langkah_selesai", None)
+            st.session_state.foto_limbah = []
+            st.session_state.buka_kamera = False
+            st.session_state["analisis_selesai"] = False
+            st.switch_page("pages/load_analysis.py")

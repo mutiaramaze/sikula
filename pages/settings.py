@@ -65,7 +65,3 @@ with st.container(border=True, key="kartu_sandi"):
                 st.error("Konfirmasi kata sandi tidak cocok.")
             else:
                 st.success("Kata sandi berhasil diubah.")
-
-if st.button("Keluar dari akun", use_container_width=True):
-    st.session_state.clear()
-    st.switch_page("pages/login.py")

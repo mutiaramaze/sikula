@@ -64,7 +64,7 @@ section[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"][aria-current
 .st-key-nav-riwayat [data-testid="stPageLink-NavLink"]::before { background-image: url("/app/static/images/history.svg"); }
 .st-key-nav-edukasi [data-testid="stPageLink-NavLink"]::before { background-image: url("/app/static/images/education.svg"); }
 
-.sidebar-spacer { height: calc(100vh - 480px); min-height: 24px; }
+.sidebar-spacer { height: calc(100vh - 540px); min-height: 0; }
 
 /* Kartu Profil */
 a.profile-card {
@@ -81,3 +81,6 @@ a.profile-card:hover { background: #F0F5EE; }
 .profile-name { font-size: 13px; font-weight: 700; color: var(--teks); line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .profile-level { font-size: 11px; color: var(--abu); margin-top: 2px; }
 .profile-arrow { color: #9AA59F; font-size: 18px; }
+
+.st-key-btn_logout { margin-top: 12px !important; }
+.st-key-btn_logout button { background: #FEF3F2 !important; border: 1px solid #FECDCA !important; border-radius: 12px !important; color: #B42318 !important; &:hover { background: #FEE4E2 !important; border-color: #FDA29B !important; } p { color: #B42318 !important; } }
